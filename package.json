@@ -593,7 +593,7 @@
     "istanbul": "^0.4.5",
     "lodash.flattendeep": "^4.4.0",
     "mathjax-node-page": "^3.2.0",
-    "mocha": "^11.8.0",
+    "mocha": "^12.0.3",
     "nodemon": "^3.0.0",
     "nyc": "^18.0.0",
     "pug": "^3.0.2",
@@ -604,7 +604,7 @@
     "typescript": "^7.0.2"
   },
   "overrides": {
-    "serialize-javascript": "^7.0.7"
+    "serialize-javascript": "^7.1.5"
   },
   "babel": {
     "presets": [
